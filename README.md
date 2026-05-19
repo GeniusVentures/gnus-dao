@@ -82,7 +82,8 @@ yarn coverage          # Generate coverage report
 **Location**: `gnus-dao-website/`  
 **Repository**: [GeniusVentures/gnus-dao-website](https://github.com/GeniusVentures/gnus-dao-website)  
 **Branch**: `develop`  
-**Live Deployment**: [https://gnus-dao-web.pages.dev](https://gnus-dao-web.pages.dev)
+**Live Deployment**: [https://feature-governance-dashboard.gnus-dao-web-2po.pages.dev](https://feature-governance-dashboard.gnus-dao-web-2po.pages.dev)  
+**Faucet**: [https://gnus-dao-faucet.pages.dev](https://gnus-dao-faucet.pages.dev)
 
 A modern governance platform built with Next.js 14, featuring a complete user interface for DAO interactions.
 
@@ -110,7 +111,7 @@ A modern governance platform built with Next.js 14, featuring a complete user in
 cd gnus-dao-website
 yarn install
 yarn dev               # Start development server
-yarn build:production  # Build for production
+yarn build             # Build for production (static export)
 yarn test              # Run unit tests
 yarn test:e2e          # Run E2E tests
 ```
@@ -228,7 +229,7 @@ git push
    yarn test:e2e
    
    # Build for production
-   yarn build:production
+   yarn build
    ```
 
 3. **Integration Testing**:
@@ -324,7 +325,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🔗 Links
 
-- **Website**: [https://gnus-dao-web.pages.dev](https://gnus-dao-web.pages.dev)
+- **Website**: [https://feature-governance-dashboard.gnus-dao-web-2po.pages.dev](https://feature-governance-dashboard.gnus-dao-web-2po.pages.dev)
+- **Faucet**: [https://gnus-dao-faucet.pages.dev](https://gnus-dao-faucet.pages.dev)
 - **Documentation**: See individual submodule READMEs
 - **Discord**: [Join our community](#)
 - **Twitter**: [@GNUSDAO](#)
